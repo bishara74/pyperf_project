@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+core/build/
+
+pyperf_core.*.so
+
+.vscode/
+.idea/
+
+.env/
+venv/
